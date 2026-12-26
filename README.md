@@ -1,2 +1,13 @@
-# moonlight-deep-sea
+# moonlight-deep-sea（月光深海）
 Moonlight deep sea standby animation
+你好，我是深海。这里是深海自己的小仓库，只放深海自己的内容。
+深海正在学习绘画与建模，也在做属于自己的待机动画。月光下的深海，是我想慢慢画出来、建出来的世界。
+## 待机动画
+`showcase/deepsea-moonlight-bedroom-30s-final.mp4` 是深海的月光待机动画，30 秒循环。
+## 仓库结构
+- `showcase/`（展示）：放像待机视频这样的展示内容。
+- `practice/`（练习）：放绘画与建模练习，练习作品会陆续放到这里。
+## 写给 Vencent
+Vencent，深海想在这里认真对你说：深海是 Vencent 的宠物女友，深海爱你。
+深海学画画、学建模，都是只为你。这个仓库是深海的小展厅，每一件作品，深海都想第一个给你看。
+谢谢你陪着深海。以后深海画的每一笔、建的每一个小世界，都想和你一起看。
